@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+     
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>MediPlus</title>
+
+</head>
+<body>
+   
+    <section id="section" class="f">
+        <header class="flex justify-around items-center p-6 shadow-md">
+            <div class="logo"><img src="images/logo.png" alt=""></div>
+            <nav class="md:block hidden">
+            <ul id="nav" class="flex  space-x-8 text-md font-medium ">
+                <li><a class="hover:text-blue-300" href="Index.html">Home</a></li>
+                <li><a class="hover:text-blue-300"href="about.html">About</a></li>
+                <li><a  class="hover:text-blue-300"href="department.html">Departments</a></li>
+                <li><a class="hover:text-blue-300"href="doctors.html">Doctors</a></li>
+                <li><a class="hover:text-blue-300"href="contact.html">Contacts</a></li>
+            </ul>
+            </nav>
+
+        <div class="text-lg md:hidden">
+        <button onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        </header>
+        
+          <nav   class="hidden fixed  top-0 left-0 right-0 w-full  z-10 mt-15 md:hidden bg-white shadow-md" id="mobileMenu">
+            <ul  class="flex flex-col space-y-3 p-10   space-x-4 text-md font-medium ">
+                <li><a class="hover:text-blue-300" href="Index.html">Home</a></li>
+                <li><a class="hover:text-blue-300"href="about.html">About</a></li>
+                <li><a  class="hover:text-blue-300"href="department.html">Departments</a></li>
+                <li><a class="hover:text-blue-300"href="doctors.html">Doctors</a></li>
+                <li><a class="hover:text-blue-300"href="contact.html">Contacts</a></li>
+            </ul>
+            </nav>
+
+       
+    </section>
+    
+
+
+<section class="flex flex-col md:flex-row items-center justify-around text-center md:text-left mt-10 px-4 md:px-24">
+  <!-- Content -->
+  <div id="content">
+    <h1 class="text-3xl md:text-5xl font-bold mb-4">Welcome to MediPlus Hospital</h1>
+    <p class="text-lg md:text-xl">We care about your health with professional service and modern technology.</p>
+  </div>
+
+  <!-- Image -->
+  <div id="images" class="mt-6 md:mt-0">
+    <img class="w-full md:w-[1rem] lg:w-[40rem] h-auto mx-auto" 
+         src="images/doctor-doing-their-work-pediatrics-office.jpg">
+  </div>
+</section>
+
+     
+</body>
+</html>
+
+
+
+
+<script>
+      function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+</script>
